@@ -1,0 +1,53 @@
+import type { WorkshopSlot } from "../types/workshop";
+
+export const workshopSlots: WorkshopSlot[] = [
+  {
+    id: "ws-1",
+    date: "2026-06-14",
+    time: "10:30",
+    title: "Introduction to Soy Pouring",
+    duration: "2.5 hours",
+    priceGbp: 85,
+    status: "available",
+    spotsLeft: 6,
+  },
+  {
+    id: "ws-2",
+    date: "2026-06-14",
+    time: "14:00",
+    title: "Scent Blending Masterclass",
+    duration: "3 hours",
+    priceGbp: 120,
+    status: "few_left",
+    spotsLeft: 2,
+  },
+  {
+    id: "ws-3",
+    date: "2026-06-21",
+    time: "10:30",
+    title: "Introduction to Soy Pouring",
+    duration: "2.5 hours",
+    priceGbp: 85,
+    status: "available",
+    spotsLeft: 8,
+  },
+  {
+    id: "ws-4",
+    date: "2026-06-21",
+    time: "14:00",
+    title: "Private Group Session",
+    duration: "3 hours",
+    priceGbp: 150,
+    status: "full",
+  },
+  {
+    id: "ws-5",
+    date: "2026-06-28",
+    time: "11:00",
+    title: "Botanical Embedding",
+    duration: "2 hours",
+    priceGbp: 75,
+    status: "available",
+    spotsLeft: 5,
+  },
+];

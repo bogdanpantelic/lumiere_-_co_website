@@ -1,0 +1,31 @@
+.section {
+  padding-block: var(--space-16);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: var(--space-24);
+  }
+}
+
+.cream {
+  background: var(--background-surface);
+}
+
+.sage {
+  background: var(--color-muted-sage);
+  color: var(--color-deep-charcoal);
+}
+
+.sage p {
+  color: var(--color-charcoal-muted);
+}
+
+.dark {
+  background: var(--color-deep-charcoal);
+  color: var(--color-parchment);
+}
+
+.dark p {
+  color: var(--color-oat);
+}

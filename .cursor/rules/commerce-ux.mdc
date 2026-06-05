@@ -1,0 +1,39 @@
+---
+description: Shop, cart, homepage sections, and conversion patterns
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Commerce UX
+
+Luxury editorial ecommerce — not marketplace templates.
+
+## Homepage must-haves
+
+HeroAtelier, StoryWithGallery, CollectionGrid (hover scent notes + quick-add), SeasonalDropCountdown (live timer + email), ProcessJourney, WorkshopCalendarMock, TestimonialNotes (no stars), NewsletterOffer, StockistFooter.
+
+## Product card / grid
+
+Image, name, scent descriptor, price. Hover/focus: scent notes overlay. Quick-add always available on touch. Keyboard accessible.
+
+## Product detail
+
+name/tagline → story → scent pyramid → materials → qty → add to bag → gift → subscription upsell → max 3 related.
+
+## Seasonal Drop
+
+Prominent countdown to real launch date; waitlist email; premium parchment/charcoal styling — not neon sale UI.
+
+## Cart
+
+Drawer or `/cart`: gift message, subtotal, **Proceed to checkout** (Shopify/Stripe handoff).
+
+## Workshop
+
+WorkshopCalendarMock: mock book flow; label until Calendly/API integrated.
+
+## Avoid
+
+Star ratings, pure white cards, purple accents, fake countdown dates, hover-only actions without touch fallback.
+
+Guides: `docs/UX_AND_COMMERCE_RULES.md`, `docs/DESIGN_SYSTEM.md`

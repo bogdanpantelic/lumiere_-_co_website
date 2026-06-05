@@ -1,0 +1,41 @@
+.panel {
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: var(--text-label);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  margin-bottom: var(--space-4);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin: var(--space-8) auto;
+  max-width: 28rem;
+}
+
+@media (min-width: 480px) {
+  .form {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+.success {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  margin: var(--space-8) 0;
+}
+
+.gdpr {
+  font-size: var(--text-small);
+  margin: 0;
+}
+
+.gdpr a {
+  color: inherit;
+}

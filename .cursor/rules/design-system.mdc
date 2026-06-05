@@ -1,0 +1,32 @@
+---
+description: Design tokens, palette, typography, and homepage section specs
+globs: src/**/*.{css,tsx,ts}
+alwaysApply: false
+---
+
+# Design System
+
+Kinfolk meets Parisian apothecary. Warm editorial luxury — not cold corporate.
+
+## Palette (no pure white, no purple)
+
+Use tokens from `src/styles/tokens.css`: parchment `#F3EBDD`, warm cream, muted sage, deep charcoal `#25231F`, aged brass accent sparingly.
+
+## Typography
+
+- Headings: Cormorant Garamond (serif), airy, not heavy bold
+- Body: Source Sans 3 or Inter, light/regular
+- Labels: uppercase sans, letter-spaced
+
+## Homepage sections (order)
+
+HeroAtelier → StoryWithGallery → CollectionGrid → SeasonalDropCountdown → ProcessJourney → WorkshopCalendarMock → TestimonialNotes → NewsletterOffer → StockistFooter
+
+## Key interactions
+
+- CollectionGrid: scent notes on hover/focus; quick-add with touch fallback
+- SeasonalDropCountdown: prominent, real `launchAt`, parchment/charcoal styling
+- WorkshopCalendarMock: mock booking only until API wired
+- Testimonials: quotes only, no star ratings
+
+Full spec: `docs/DESIGN_SYSTEM.md`

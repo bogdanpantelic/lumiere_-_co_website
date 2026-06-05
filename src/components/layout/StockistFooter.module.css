@@ -1,0 +1,96 @@
+.footer {
+  background: var(--color-deep-charcoal);
+  color: var(--color-parchment);
+  padding: var(--space-16) var(--space-6) var(--space-8);
+}
+
+.inner {
+  max-width: var(--max-content);
+  margin-inline: auto;
+  display: grid;
+  gap: var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .inner {
+    grid-template-columns: 1.4fr 1fr 0.8fr 0.8fr;
+    gap: var(--space-8);
+  }
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin: 0 0 var(--space-2);
+}
+
+.tagline,
+.sustainability {
+  font-size: var(--text-small);
+  color: var(--color-oat);
+  margin-bottom: var(--space-4);
+}
+
+.social {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--color-parchment);
+  text-decoration: none;
+}
+
+.social:hover {
+  color: var(--color-aged-brass);
+}
+
+.columnTitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-label);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  font-weight: 500;
+  margin-bottom: var(--space-4);
+  color: var(--color-oat);
+}
+
+.stockistList,
+.linkList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stockistList li,
+.linkList li {
+  margin-bottom: var(--space-3);
+}
+
+.stockistName {
+  display: block;
+  font-size: var(--text-small);
+}
+
+.stockistCity {
+  font-size: var(--text-label);
+  color: var(--color-olive-smoke);
+}
+
+.linkList a {
+  font-size: var(--text-small);
+  color: var(--color-parchment);
+  text-decoration: none;
+}
+
+.linkList a:hover {
+  color: var(--color-aged-brass);
+}
+
+.copyright {
+  max-width: var(--max-content);
+  margin: var(--space-12) auto 0;
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-charcoal-muted);
+  font-size: var(--text-label);
+  color: var(--color-olive-smoke);
+  text-align: center;
+}

@@ -1,0 +1,38 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex: 1;
+  min-width: 0;
+}
+
+.label {
+  font-size: var(--text-label);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--text-secondary);
+}
+
+.input {
+  min-height: 44px;
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  color: var(--text-primary);
+  background: var(--background-page);
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius-soft);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-aged-brass);
+  box-shadow: 0 0 0 1px var(--color-aged-brass);
+}
+
+.dark .input,
+.sectionDark .input {
+  background: var(--color-charcoal-muted);
+  border-color: var(--color-olive-smoke);
+  color: var(--color-parchment);
+}

@@ -1,0 +1,34 @@
+---
+description: Frontend folder structure, components, and accessibility
+globs: src/**/*.{ts,tsx,js,jsx,css}
+alwaysApply: false
+---
+
+# Frontend Architecture
+
+Stack: Vite + React + TypeScript + React Router. CSS Modules + tokens in `src/styles/tokens.css`.
+
+## Layout
+
+```
+src/app/       → router, providers, layout
+src/pages/     → route orchestration only
+src/features/  → home, catalog, cart, seasonal, story, newsletter, workshops
+src/components/→ reusable dumb UI
+src/data/      → products, nav, copy
+src/lib/       → utils, integration adapters
+```
+
+Pages compose features; features use components. No cart logic or heavy styling in page files.
+
+## Rules
+
+- Semantic HTML (`main`, `nav`, `article`, `section`)
+- WCAG 2.1 AA: focus visible, alt text, 44px touch targets
+- Design tokens — no scattered magic numbers
+- Integration stubs in `src/lib/integrations/` — no fake payment success
+- TypeScript strict; shared types in `src/types/`
+
+Homepage: compose `features/home/*` sections per `docs/DESIGN_SYSTEM.md`.
+
+Full guide: `docs/ARCHITECTURE.md`, `docs/TECH_STACK.md`, `docs/DESIGN_SYSTEM.md`

@@ -1,0 +1,88 @@
+import type { Product } from "../types/product";
+
+export const products: Product[] = [
+  {
+    id: "fig-stone",
+    slug: "fig-stone",
+    name: "Fig & Stone",
+    tagline: "Green fig, rain-washed minerals, cedar smoke",
+    scentNotes: {
+      top: ["Green fig leaf", "Bergamot"],
+      heart: ["Mineral accord", "Iris"],
+      base: ["Cedar", "Musk"],
+    },
+    priceGbp: 48,
+    image: "/images/products/product-cedar-sage.jpg",
+    imageAlt: "Fig & Stone candle in warm natural light on linen",
+  },
+  {
+    id: "provence-dusk",
+    slug: "provence-dusk",
+    name: "Provence Dusk",
+    tagline: "Lavender, honeyed hay, sun-warmed stone",
+    scentNotes: {
+      top: ["Lavender", "Petitgrain"],
+      heart: ["Hay absolute", "Rosemary"],
+      base: ["Amber", "Tonka"],
+    },
+    priceGbp: 52,
+    image: "/images/products/product-lavender-mist.jpg",
+    imageAlt: "Provence Dusk candle beside dried lavender sprigs",
+  },
+  {
+    id: "winter-atelier",
+    slug: "winter-atelier",
+    name: "Winter Atelier",
+    tagline: "Smoked birch, beeswax, crushed clove",
+    scentNotes: {
+      top: ["Birch tar", "Orange peel"],
+      heart: ["Beeswax", "Clove bud"],
+      base: ["Vanilla", "Sandalwood"],
+    },
+    priceGbp: 56,
+    image: "/images/products/product-amber-vetiver.jpg",
+    imageAlt: "Winter Atelier candle on a stone shelf in soft light",
+  },
+  {
+    id: "cedar-fig",
+    slug: "cedar-fig",
+    name: "Cedar & Fig",
+    tagline: "Resinous cedar, ripe fig, warm skin",
+    scentNotes: {
+      top: ["Fig", "Cardamom"],
+      heart: ["Cedarwood", "Jasmine"],
+      base: ["Labdanum", "Musk"],
+    },
+    priceGbp: 48,
+    image: "/images/products/product-cedar-sage.jpg",
+    imageAlt: "Cedar & Fig candle with botanical props",
+  },
+  {
+    id: "river-moss",
+    slug: "river-moss",
+    name: "River Moss",
+    tagline: "Wet stone, oakmoss, morning air",
+    scentNotes: {
+      top: ["Galbanum", "Violet leaf"],
+      heart: ["Oakmoss", "Geranium"],
+      base: ["Vetiver", "Ambergris accord"],
+    },
+    priceGbp: 54,
+    image: "/images/products/product-amber-vetiver.jpg",
+    imageAlt: "River Moss candle in an apothecary-style setting",
+  },
+  {
+    id: "gift-trio",
+    slug: "gift-trio",
+    name: "Gift Trio",
+    tagline: "Three votives — Fig, Lavender, Cedar",
+    scentNotes: {
+      top: ["Assorted"],
+      heart: ["Assorted"],
+      base: ["Assorted"],
+    },
+    priceGbp: 72,
+    image: "/images/products/product-collection-flat.jpg",
+    imageAlt: "Gift trio of three small candles in kraft packaging",
+  },
+];
