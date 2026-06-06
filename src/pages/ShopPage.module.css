@@ -1,0 +1,19 @@
+.eyebrow {
+  font-size: var(--text-label);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--color-olive-smoke);
+  margin-bottom: var(--space-4);
+}
+
+.intro p {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--text-secondary);
+  max-width: 65ch;
+  margin-bottom: var(--space-4);
+}
+
+.intro p:last-child {
+  margin-bottom: 0;
+}

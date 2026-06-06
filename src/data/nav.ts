@@ -9,6 +9,7 @@ export const mainNav = [
 export const footerNav = [
   { label: "Shop", href: "/shop" },
   { label: "Our Story", href: "/about" },
+  { label: "Candle Care", href: "/candle-care" },
   { label: "Subscription", href: "/subscription" },
   { label: "Loyalty", href: "/loyalty" },
   { label: "Contact", href: "/contact" },

@@ -38,7 +38,7 @@
 .figure {
   margin: 0;
   overflow: hidden;
-  background: var(--background-surface);
+  background: var(--background-elevated);
 }
 
 .figure:first-child,

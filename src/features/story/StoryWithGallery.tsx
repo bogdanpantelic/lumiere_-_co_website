@@ -3,6 +3,7 @@ import { Container } from "../../components/ui/Container";
 import { Section } from "../../components/ui/Section";
 import { Reveal } from "../../components/ui/Reveal";
 import { useParallaxOffset } from "../../lib/useScrollProgress";
+import { aboutContent } from "../../data/about";
 import styles from "./StoryWithGallery.module.css";
 
 const galleryImages = [
@@ -62,16 +63,9 @@ export function StoryWithGallery() {
           <Reveal className={styles.copy}>
             <p className={styles.eyebrow}>Our story</p>
             <h2>Élise & the Bermondsey atelier</h2>
-            <p>
-              French-born maker Élise Moreau founded Lumière in 2017 after years
-              of training in Grasse and London. Every candle is poured by hand in
-              our Bermondsey studio — never outsourced, never rushed.
-            </p>
-            <p>
-              We source soy wax from certified growers, cotton wicks from family
-              mills, and botanicals from small farms and foragers across
-              Europe. The story is in the materials.
-            </p>
+            {aboutContent.teaserParagraphs.map((paragraph) => (
+              <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+            ))}
             <Link to="/about" className={styles.link}>
               Read our story
             </Link>

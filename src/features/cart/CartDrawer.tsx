@@ -14,8 +14,16 @@ const FOCUSABLE =
 const EXIT_MS = 350;
 
 export function CartDrawer() {
-  const { lines, itemCount, subtotalGbp, isOpen, closeCart, removeItem } =
-    useCart();
+  const {
+    lines,
+    itemCount,
+    subtotalGbp,
+    giftMessage,
+    setGiftMessage,
+    isOpen,
+    closeCart,
+    removeItem,
+  } = useCart();
   const prefersReducedMotion = usePrefersReducedMotion();
   const [isRendered, setIsRendered] = useState(false);
   const [isExiting, setIsExiting] = useState(false);
@@ -28,10 +36,19 @@ export function CartDrawer() {
 
   const handleCheckout = useCallback(() => {
     if (itemCount === 0) return;
+    const summary = resolvedLines
+      .map(
+        (entry) =>
+          `${entry.displayName}${entry.samplerScentNames ? ` (${entry.samplerScentNames.join(", ")})` : ""} × ${entry.line.quantity}`,
+      )
+      .join("\n");
+    const giftNote = giftMessage.trim()
+      ? `\n\nGift message:\n${giftMessage.trim()}`
+      : "";
     window.alert(
-      "Checkout preview — we will connect to live payments when the studio store launches.",
+      `Checkout preview — we will connect to live payments when the studio store launches.\n\n${summary}\n\nSubtotal: ${formatPrice(subtotalGbp)}${giftNote}`,
     );
-  }, [itemCount]);
+  }, [itemCount, resolvedLines, giftMessage, subtotalGbp]);
 
   useEffect(() => {
     if (isOpen) {
@@ -157,48 +174,77 @@ export function CartDrawer() {
         ) : (
           <>
             <ul className={styles.list}>
-              {resolvedLines.map(({ line, product }) => (
-                <li key={product.id} className={styles.line}>
-                  <Link
-                    to={`/shop/${product.slug}`}
-                    className={styles.thumb}
-                    onClick={closeCart}
-                    tabIndex={isExiting ? -1 : 0}
-                  >
-                    <img src={product.image} alt={product.imageAlt} />
-                  </Link>
-                  <div className={styles.lineBody}>
+              {resolvedLines.map((entry) => (
+                <li key={entry.lineKey} className={styles.line}>
+                  {entry.product.slug !== "scent-sampler" ? (
                     <Link
-                      to={`/shop/${product.slug}`}
-                      className={styles.lineName}
+                      to={`/shop/${entry.product.slug}`}
+                      className={styles.thumb}
                       onClick={closeCart}
                       tabIndex={isExiting ? -1 : 0}
                     >
-                      {product.name}
+                      <img src={entry.product.image} alt={entry.product.imageAlt} />
                     </Link>
+                  ) : (
+                    <div className={styles.thumb}>
+                      <img src={entry.product.image} alt={entry.product.imageAlt} />
+                    </div>
+                  )}
+                  <div className={styles.lineBody}>
+                    {entry.product.slug !== "scent-sampler" ? (
+                      <Link
+                        to={`/shop/${entry.product.slug}`}
+                        className={styles.lineName}
+                        onClick={closeCart}
+                        tabIndex={isExiting ? -1 : 0}
+                      >
+                        {entry.displayName}
+                      </Link>
+                    ) : (
+                      <p className={styles.lineName}>{entry.displayName}</p>
+                    )}
+                    {entry.samplerScentNames && (
+                      <p className={styles.samplerScents}>
+                        {entry.samplerScentNames.join(" · ")}
+                      </p>
+                    )}
                     <p className={styles.lineMeta}>
-                      {formatPrice(product.priceGbp)}
-                      {line.quantity > 1 && (
-                        <span className={styles.qty}> × {line.quantity}</span>
+                      {formatPrice(entry.unitPriceGbp)}
+                      {entry.line.quantity > 1 && (
+                        <span className={styles.qty}> × {entry.line.quantity}</span>
                       )}
                     </p>
                     <button
                       type="button"
                       className={styles.remove}
-                      onClick={() => removeItem(product.id)}
+                      onClick={() => removeItem(entry.lineKey)}
                       tabIndex={isExiting ? -1 : 0}
                     >
                       Remove
                     </button>
                   </div>
                   <p className={styles.lineTotal}>
-                    {formatPrice(product.priceGbp * line.quantity)}
+                    {formatPrice(entry.unitPriceGbp * entry.line.quantity)}
                   </p>
                 </li>
               ))}
             </ul>
 
             <footer className={styles.footer}>
+              <label className={styles.giftLabel} htmlFor="gift-message">
+                Gift message
+                <span className={styles.giftHint}>Optional — included with your order</span>
+              </label>
+              <textarea
+                id="gift-message"
+                className={styles.giftInput}
+                value={giftMessage}
+                onChange={(e) => setGiftMessage(e.target.value)}
+                placeholder="A note for the recipient…"
+                rows={3}
+                maxLength={240}
+                tabIndex={isExiting ? -1 : 0}
+              />
               <div className={styles.subtotalRow}>
                 <span>Subtotal</span>
                 <span>{formatPrice(subtotalGbp)}</span>

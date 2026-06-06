@@ -1,7 +1,6 @@
 import { Container } from "../../components/ui/Container";
 import { Section } from "../../components/ui/Section";
 import { Reveal } from "../../components/ui/Reveal";
-import { BeforeAfterSlider } from "../../components/ui/BeforeAfterSlider";
 import styles from "./ProcessJourney.module.css";
 
 const steps = [
@@ -47,20 +46,6 @@ export function ProcessJourney() {
           <p>
             Every step happens in our Bermondsey atelier — nothing is
             mass-produced or rushed.
-          </p>
-        </Reveal>
-
-        <Reveal className={styles.comparison}>
-          <BeforeAfterSlider
-            beforeSrc="/images/process/process-raw.jpg"
-            beforeAlt="Raw botanicals, wax, and wicks on the studio bench"
-            afterSrc="/images/process/process-finished.jpg"
-            afterAlt="A finished Lumière candle in gift packaging"
-            beforeLabel="Raw botanicals"
-            afterLabel="Finished candle"
-          />
-          <p className={styles.comparisonCaption}>
-            Drag to compare raw materials with the finished pour.
           </p>
         </Reveal>
 

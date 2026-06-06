@@ -12,6 +12,7 @@ export function HeroAtelier() {
 
   return (
     <section
+      id="hero-atelier"
       ref={heroRef}
       className={styles.hero}
       aria-label="Welcome to the atelier"
@@ -42,7 +43,8 @@ export function HeroAtelier() {
       <Reveal className={styles.content}>
         <p className={styles.eyebrow}>Bermondsey · Since 2017</p>
         <h1 className={styles.title}>
-          Hand-poured candles from our London atelier
+          Close the door. <br /><span className={styles.titleLight}>Light one. <br /></span>{" "}
+          <span className={styles.titleStay}>Stay a while.</span>
         </h1>
         <p className={styles.lead}>
           Small batches. Natural soy wax. Botanicals gathered across Europe.

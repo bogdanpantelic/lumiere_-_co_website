@@ -7,7 +7,7 @@
   font-size: var(--text-small);
   font-weight: 400;
   letter-spacing: 0.04em;
-  border-radius: var(--radius-soft);
+  border-radius: var(--radius-pill);
   border: 1px solid transparent;
   transition:
     opacity var(--duration-fast) var(--ease-editorial),
@@ -39,6 +39,7 @@
   color: var(--text-primary);
   padding-inline: 0;
   min-height: auto;
+  border-radius: 0;
   text-decoration: underline;
   text-underline-offset: 0.25em;
 }

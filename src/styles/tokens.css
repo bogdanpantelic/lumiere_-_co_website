@@ -1,15 +1,19 @@
 :root {
-  --color-parchment: #f3ebdd;
-  --color-warm-cream: #eadfcb;
-  --color-oat: #d8c9b2;
-  --color-muted-sage: #a8b29a;
-  --color-olive-smoke: #6f765f;
-  --color-soft-clay: #b88f72;
-  --color-aged-brass: #a9824a;
-  --color-deep-charcoal: #25231f;
-  --color-charcoal-muted: #4a4743;
+  --color-border-hero: #5a534e;
+  --color-parchment: #eedbbf;
+  --color-warm-cream: #bda99c;
+  --color-hover-header:rgb(139, 122, 110);
+  --color-new-header: #d6c8b5;
+  --color-mid-cream: #534840;
+  --color-oat: #c9b398;
+  --color-muted-sage: #c49a7a;
+  --color-olive-smoke: #7a5c4a;
+  --color-soft-clay: #c47a5a;
+  --color-aged-brass: #b8863a;
+  --color-deep-charcoal: #332a24;
+  --color-charcoal-muted: #7e5c4d;
   --background-page: var(--color-parchment);
-  --background-surface: var(--color-warm-cream);
+  --background-surface: var(--color-parchment);
   --background-elevated: var(--color-oat);
   --text-primary: var(--color-deep-charcoal);
   --text-secondary: var(--color-charcoal-muted);
@@ -19,8 +23,9 @@
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-sans: "Source Sans 3", system-ui, sans-serif;
   --font-script: "Caveat", cursive;
-  --text-h1: clamp(2.75rem, 5vw, 5.5rem);
-  --text-h2: clamp(2rem, 3.5vw, 3.5rem);
+  --text-glavni: clamp(3.5rem, 6vw, 6.5rem);
+  --text-h1: clamp(3rem, 5vw, 5.5rem);
+  --text-h2: clamp(2.7rem, 3.5vw, 3.5rem);
   --text-h3: clamp(1.5rem, 2.5vw, 2.25rem);
   --text-body: clamp(1rem, 1.1vw, 1.125rem);
   --text-small: 0.875rem;
@@ -38,9 +43,12 @@
   --space-16: 4rem;
   --space-24: 6rem;
   --max-content: 75rem;
-  --radius-soft: 2px;
+  --radius-soft: 6px;
+  --radius-squircle: 14px;
+  --radius-pill: 9999px;
   --shadow-subtle: 0 4px 24px rgba(37, 35, 31, 0.06);
   --ease-editorial: cubic-bezier(0.4, 0, 0.2, 1);
   --duration-fast: 200ms;
   --duration-normal: 350ms;
+  --duration-quiz-step: 600ms;
 }

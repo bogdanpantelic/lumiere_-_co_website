@@ -8,10 +8,12 @@ import { Section } from "../../components/ui/Section";
 import { Button } from "../../components/ui/Button";
 import { Reveal } from "../../components/ui/Reveal";
 import { IngredientPopover } from "../../components/ui/IngredientPopover";
+import { collectionContent } from "../../data/collection";
 import styles from "./CollectionGrid.module.css";
 
 interface CollectionGridProps {
   limit?: number;
+  showClosing?: boolean;
 }
 
 function ScentNote({ note, light }: { note: string; light?: boolean }) {
@@ -42,20 +44,17 @@ function NoteList({ notes, light }: { notes: string[]; light?: boolean }) {
   );
 }
 
-export function CollectionGrid({ limit }: CollectionGridProps) {
+export function CollectionGrid({ limit, showClosing }: CollectionGridProps) {
   const { addItem } = useCart();
   const items = limit ? products.slice(0, limit) : products;
 
   return (
-    <Section id="collection" variant="cream">
+    <Section id="collection">
       <Container>
         <Reveal as="header" className={styles.header}>
           <p className={styles.eyebrow}>The collection</p>
-          <h2>Scents poured in small batches</h2>
-          <p className={styles.intro}>
-            Hover to read the notes. Tap a note to learn where it is sourced.
-            Add to your bag without leaving the grid.
-          </p>
+          <h2>{collectionContent.gridTitle}</h2>
+          <p className={styles.intro}>{collectionContent.gridIntro}</p>
         </Reveal>
         <ul className={styles.grid}>
           {items.map((product, index) => (
@@ -114,11 +113,18 @@ export function CollectionGrid({ limit }: CollectionGridProps) {
             </Reveal>
           ))}
         </ul>
-        <Reveal className={styles.footer}>
-          <Link to="/shop" className={styles.viewAll}>
-            View full collection
-          </Link>
-        </Reveal>
+        {showClosing && (
+          <Reveal className={styles.closing}>
+            <p>{collectionContent.closing}</p>
+          </Reveal>
+        )}
+        {!showClosing && (
+          <Reveal className={styles.footer}>
+            <Link to="/shop" className={styles.viewAll}>
+              View full collection
+            </Link>
+          </Reveal>
+        )}
       </Container>
     </Section>
   );

@@ -37,7 +37,7 @@ export function WorkshopCalendarMock({ compact }: WorkshopCalendarMockProps) {
   }
 
   return (
-    <Section id="workshops" variant="cream">
+    <Section id="workshops">
       <Container>
         <Reveal className={styles.layout}>
           <figure className={styles.media}>            <img

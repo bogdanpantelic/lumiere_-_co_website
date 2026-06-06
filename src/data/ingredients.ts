@@ -9,72 +9,72 @@ export const ingredients: Ingredient[] = [
   {
     id: "vetiver",
     name: "Vetiver",
-    region: "Réunion Island",
+    region: "Haiti",
     description:
-      "Steam-distilled roots from a family farm on Réunion. Earthy, smoky, and grounding — the anchor in our River Moss base.",
+      "Haitian vetiver from iron-rich red clay in Les Cayes — smoky, leathery, and widely regarded as the finest in the world. The anchor in Amber & Vetiver and Moss & Mineral.",
   },
   {
     id: "cedarwood",
     name: "Cedarwood",
     region: "Atlas Mountains, Morocco",
     description:
-      "Sustainably harvested Atlas cedar. Resinous and warm, it lends depth to our woodland scents without overpowering the blend.",
+      "Atlas cedarwood steam-distilled outside Azrou. Warm and round, it behaves more like a base note than a woody modifier — essential to Cedar & Sage.",
   },
   {
     id: "lavender",
     name: "Lavender",
-    region: "Provence, France",
+    region: "Drôme Valley, France",
     description:
-      "High-altitude lavender from a small cooperative near Sault. Cut at dawn for the clearest, most honeyed floral character.",
+      "Altitude-grown lavender from the Bonnet family farm above Die. Higher linalool concentration and a clarity lowland crops cannot replicate — the heart of Lavender Mist.",
   },
   {
     id: "bergamot",
     name: "Bergamot",
     region: "Calabria, Italy",
     description:
-      "Cold-pressed peel from Calabrian orchards. Bright and slightly bitter — the opening note in many of our Mediterranean blends.",
+      "Cold-pressed peel with characteristic brightness. A whisper in Lavender Mist; the opening note in Bergamot & White Tea.",
   },
   {
     id: "oakmoss",
     name: "Oakmoss",
     region: "Balkans",
     description:
-      "Ethically foraged oakmoss lichen from Balkan forests. Wet stone and forest floor — essential to our chypre-style compositions.",
+      "Ethically foraged oakmoss lichen. Wet stone and forest floor — the mineral heart of Moss & Mineral.",
   },
   {
-    id: "fig",
-    name: "Fig",
+    id: "rose",
+    name: "Rose absolute",
     region: "Grasse, France",
     description:
-      "A green fig accord built from leaf and fruit extracts sourced near Grasse. Milky, sun-warmed, and quietly luxurious.",
-  },
-  {
-    id: "iris",
-    name: "Iris",
-    region: "Tuscany, Italy",
-    description:
-      "Orris root aged three years before extraction. Powdery, violet-tinged, and impossibly refined in the heart of Fig & Stone.",
-  },
-  {
-    id: "galbanum",
-    name: "Galbanum",
-    region: "Iran",
-    description:
-      "Resin tapped from wild ferula plants. Sharp green cut-grass notes that open River Moss like morning air over wet stone.",
+      "Centifolia rose absolute from Grasse, solvent-extracted to capture the full spectrum of the flower. The most costly ingredient we work with — the foundation of Rose Absolute.",
   },
   {
     id: "sandalwood",
     name: "Sandalwood",
     region: "Mysore, India",
     description:
-      "Certified sustainable Mysore sandalwood. Creamy, milky, and long-lasting — the quiet warmth beneath Winter Atelier.",
+      "Certified sustainable Mysore sandalwood. Creamy and long-lasting — the quiet warmth beneath Rose Absolute.",
   },
   {
-    id: "tonka",
-    name: "Tonka",
-    region: "Venezuela",
+    id: "neroli",
+    name: "Neroli",
+    region: "Grasse, France",
     description:
-      "Cured tonka beans with their signature almond-hay sweetness. Rounds Provence Dusk with a soft, hay-dried warmth.",
+      "Extracted from bitter orange blossom. Simultaneously fresh and faintly floral — the bright opening of Neroli & Warm Cotton.",
+  },
+  {
+    id: "fig",
+    name: "Fig",
+    region: "Grasse, France",
+    description:
+      "A ripe fig accord — full and almost jammy rather than green. The opening note in Fig & Dark Tobacco.",
+  },
+  {
+    id: "amber",
+    name: "Amber",
+    region: "Resinous accord",
+    description:
+      "Warm, resinous amber forming the settled base of Amber & Vetiver — grounding without tipping into sweetness.",
   },
 ];
 

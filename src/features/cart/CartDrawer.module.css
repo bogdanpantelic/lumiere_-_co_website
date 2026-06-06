@@ -9,7 +9,7 @@
   inset: 0;
   border: none;
   padding: 0;
-  background: rgba(37, 35, 31, 0.45);
+  background: rgba(42, 31, 26, 0.45);
   cursor: pointer;
   opacity: 0;
   animation: fadeIn var(--duration-normal) var(--ease-editorial) forwards;
@@ -24,7 +24,7 @@
   top: 0;
   right: 0;
   bottom: 0;
-  width: min(100%, 26rem);
+  width: min(100vw, 26rem);
   display: flex;
   flex-direction: column;
   background: var(--color-parchment);
@@ -64,6 +64,7 @@
   line-height: 1;
   background: transparent;
   border: 1px solid var(--border-warm);
+  border-radius: var(--radius-soft);
   color: var(--text-primary);
   cursor: pointer;
 }
@@ -176,10 +177,56 @@
   letter-spacing: var(--tracking-label);
 }
 
+.samplerScents {
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+  margin: 0 0 var(--space-2);
+  line-height: 1.4;
+}
+
 .footer {
   padding: var(--space-6);
   border-top: 1px solid var(--border-warm);
   flex-shrink: 0;
+}
+
+.giftLabel {
+  display: block;
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.giftHint {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--text-secondary);
+  margin-top: var(--space-1);
+  font-weight: 300;
+}
+
+.giftInput {
+  width: 100%;
+  margin-bottom: var(--space-6);
+  padding: var(--space-3);
+  font-family: inherit;
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+  color: var(--text-primary);
+  background: var(--background-page);
+  border: 1px solid var(--border-warm);
+  resize: vertical;
+  min-height: 4.5rem;
+}
+
+.giftInput:focus-visible {
+  outline: 2px solid var(--color-aged-brass);
+  outline-offset: 2px;
+  border-color: var(--color-aged-brass);
 }
 
 .subtotalRow {

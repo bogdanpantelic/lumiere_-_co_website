@@ -3,7 +3,7 @@
 }
 
 .panel {
-  background: var(--background-surface);
+  background: var(--background-elevated);
   border: 1px solid var(--border-warm);
   padding: var(--space-12) var(--space-8);
   box-shadow: var(--shadow-subtle);

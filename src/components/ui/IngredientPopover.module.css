@@ -7,7 +7,7 @@
   margin: 0;
   cursor: pointer;
   text-decoration: underline;
-  text-decoration-color: rgba(234, 223, 203, 0.45);
+  text-decoration-color: rgba(223, 206, 181, 0.45);
   text-underline-offset: 0.15em;
   text-align: left;
 }
@@ -26,7 +26,7 @@
   align-items: center;
   justify-content: center;
   padding: var(--space-6);
-  background: rgba(37, 35, 31, 0.45);
+  background: rgba(42, 31, 26, 0.45);
   animation: fadeIn var(--duration-fast) var(--ease-editorial);
 }
 
@@ -54,6 +54,7 @@
   line-height: 1;
   background: transparent;
   border: 1px solid var(--border-warm);
+  border-radius: var(--radius-soft);
   color: var(--text-primary);
 }
 

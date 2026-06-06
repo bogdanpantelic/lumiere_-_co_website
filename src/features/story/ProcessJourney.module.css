@@ -3,20 +3,6 @@
   margin-bottom: var(--space-12);
 }
 
-.comparison {
-  margin-bottom: var(--space-12);
-  max-width: 48rem;
-}
-
-.comparisonCaption {
-  font-size: var(--text-small);
-  font-style: italic;
-  font-family: var(--font-serif);
-  color: var(--text-secondary);
-  margin: var(--space-4) 0 0;
-  text-align: center;
-}
-
 .eyebrow {
   font-size: var(--text-label);
   text-transform: uppercase;
@@ -55,7 +41,7 @@
   margin: 0 0 var(--space-4);
   aspect-ratio: 4 / 5;
   overflow: hidden;
-  background: var(--background-surface);
+  background: var(--background-elevated);
 }
 
 .figure img {

@@ -50,8 +50,8 @@
   z-index: 1;
   background: radial-gradient(
     ellipse at 50% 75%,
-    rgba(169, 130, 74, 0.28) 0%,
-    rgba(184, 143, 114, 0.12) 35%,
+    rgba(184, 134, 58, 0.28) 0%,
+    rgba(196, 122, 90, 0.12) 35%,
     transparent 65%
   );
   opacity: 0;
@@ -78,8 +78,8 @@
   padding: var(--space-4);
   background: linear-gradient(
     to top,
-    rgba(37, 35, 31, 0.88) 0%,
-    rgba(37, 35, 31, 0.4) 60%,
+    rgba(42, 31, 26, 0.88) 0%,
+    rgba(42, 31, 26, 0.4) 60%,
     transparent 100%
   );
   color: var(--color-parchment);
@@ -115,7 +115,7 @@
   .overlay {
     opacity: 1;
     transform: none;
-    background: rgba(37, 35, 31, 0.75);
+    background: rgba(42, 31, 26, 0.75);
     pointer-events: auto;
   }
 
@@ -162,7 +162,7 @@
 
 .noteTriggerLight {
   color: var(--text-secondary);
-  text-decoration-color: rgba(74, 71, 67, 0.35);
+  text-decoration-color: rgba(92, 74, 63, 0.35);
 }
 
 .noteTriggerLight:hover,
@@ -198,6 +198,12 @@
   }
 }
 
+@media (hover: none) {
+  .quickAdd {
+    opacity: 1;
+  }
+}
+
 .meta {
   padding-top: var(--space-4);
 }
@@ -219,6 +225,18 @@
 .price {
   font-size: var(--text-body);
   color: var(--text-primary);
+  margin: 0;
+}
+
+.closing {
+  margin-top: var(--space-12);
+  max-width: 65ch;
+}
+
+.closing p {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--text-secondary);
   margin: 0;
 }
 

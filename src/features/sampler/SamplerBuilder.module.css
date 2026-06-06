@@ -1,0 +1,120 @@
+.header {
+  max-width: 40rem;
+  margin-bottom: var(--space-8);
+}
+
+.eyebrow {
+  font-size: var(--text-label);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--color-olive-smoke);
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  margin-bottom: 0;
+}
+
+.count {
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  color: var(--color-olive-smoke);
+  margin-bottom: var(--space-4);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: 0 0 var(--space-6);
+  padding: 0;
+}
+
+.chip {
+  font: inherit;
+  font-size: var(--text-small);
+  padding: var(--space-2) var(--space-3);
+  background: var(--background-elevated);
+  border: 1px solid var(--border-warm);
+  color: var(--text-primary);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.chip:hover,
+.chip:focus-visible {
+  border-color: var(--color-aged-brass);
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.scentCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: var(--space-3);
+  background: var(--background-elevated);
+  border: 2px solid var(--border-warm);
+  cursor: pointer;
+  text-align: left;
+  min-height: 44px;
+  transition:
+    border-color var(--duration-fast) var(--ease-editorial),
+    box-shadow var(--duration-fast) var(--ease-editorial);
+}
+
+.scentCard:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.scentCardSelected {
+  border-color: var(--color-aged-brass);
+  box-shadow: 0 0 0 1px var(--color-aged-brass);
+}
+
+.scentCard img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: var(--space-3);
+}
+
+.scentName {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  margin-bottom: var(--space-1);
+}
+
+.scentTagline {
+  font-size: var(--text-small);
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.actions {
+  margin-top: var(--space-8);
+  text-align: center;
+}
+
+.actions button {
+  min-height: 48px;
+  min-width: min(100%, 16rem);
+}
