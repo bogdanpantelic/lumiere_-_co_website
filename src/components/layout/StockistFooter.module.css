@@ -1,12 +1,48 @@
 .footer {
   background: var(--color-deep-charcoal);
   color: var(--color-parchment);
-  padding: var(--space-16) var(--space-6) var(--space-8);
+  padding: 0 var(--space-6) var(--space-8);
+}
+
+.studio {
+  position: relative;
+  margin: 0 calc(-1 * var(--space-6)) var(--space-12);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.studio::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 40%;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--color-deep-charcoal) 100%
+  );
+  pointer-events: none;
+}
+
+.studio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .studio {
+    aspect-ratio: 21 / 9;
+    margin-bottom: var(--space-16);
+  }
 }
 
 .inner {
   max-width: var(--max-content);
   margin-inline: auto;
+  padding-top: var(--space-4);
   display: grid;
   gap: var(--space-12);
 }

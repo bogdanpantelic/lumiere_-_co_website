@@ -6,6 +6,14 @@ import styles from "./StockistFooter.module.css";
 export function StockistFooter() {
   return (
     <footer className={styles.footer}>
+      <figure className={styles.studio}>
+        <img
+          src="/images/footer/footer-studio.jpg"
+          alt="The Lumière atelier window at dusk, warm candlelight glowing inside the Bermondsey studio."
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
       <div className={styles.inner}>
         <div className={styles.brand}>
           <p className={styles.logo}>Lumière & Co.</p>
